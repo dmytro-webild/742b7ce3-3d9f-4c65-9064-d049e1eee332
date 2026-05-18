@@ -174,7 +174,8 @@ export default function LandingPage() {
       logoText="© 2025 MCG Merchant Services Inc."
       leftLink={{ text: "Privacy Policy", href: "#" }}
       rightLink={{ text: "Terms of Service", href: "#" }}
-      className="bg-white"
+      className="bg-white !text-black"
+      logoClassName="bg-white"
     />
   </div>
       </ReactLenis>
