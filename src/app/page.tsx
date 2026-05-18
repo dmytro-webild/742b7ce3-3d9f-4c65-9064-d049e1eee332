@@ -123,8 +123,8 @@ export default function LandingPage() {
       ]}
       title="Industries We Power"
       description="Trusted by businesses across various sectors."
-      metricTitleClassName="whitespace-nowrap"
-      valueClassName="whitespace-nowrap"
+      metricTitleClassName="text-sm md:text-base"
+      valueClassName="text-base md:text-lg"
     />
   </div>
 
@@ -175,6 +175,7 @@ export default function LandingPage() {
       logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CJIeKqO7zvo0s4wbiXzT3hoGtU/uploaded-1779128537596-ac8jibq5.png"
       logoAlt="MCG Merchant Services Logo"
       logoText="MCG Merchant Services"
+      logoClassName="brightness-150 contrast-125 saturate-150"
       columns={[
         {
           title: "Resources", items: [
