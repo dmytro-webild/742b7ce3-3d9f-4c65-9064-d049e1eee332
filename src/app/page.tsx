@@ -119,11 +119,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",          name: "Credit Card Processing",          price: "Flagship",          imageSrc: "https://img.b2bpic.net/free-photo/close-up-of-credit-card-terminal_1262-15967.jpg"},
+          id: "p1",          name: "Credit Card Processing",          price: "Flagship",          imageSrc: "https://img.b2bpic.net/free-photo/hand-holding-credit-card-over-payment-terminal_1262-18451.jpg"},
         {
-          id: "p2",          name: "Business Loans",          price: "Custom",          imageSrc: "https://img.b2bpic.net/free-photo/modern-office-desk-with-financial-documents_1262-15743.jpg"},
+          id: "p2",          name: "Business Loans",          price: "Custom",          imageSrc: "https://img.b2bpic.net/free-photo/credit-card-terminal-processing-payment-digital-receipt_1262-18456.jpg"},
         {
-          id: "p3",          name: "POS Solutions",          price: "Modern",          imageSrc: "https://img.b2bpic.net/free-photo/point-of-sale-system-in-store_1262-15822.jpg"},
+          id: "p3",          name: "POS Solutions",          price: "Modern",          imageSrc: "https://img.b2bpic.net/free-photo/close-up-of-contactless-payment-being-processed_1262-18460.jpg"},
       ]}
       title="Built for Modern Merchants"
       description="Our core solutions designed to scale with your business."
