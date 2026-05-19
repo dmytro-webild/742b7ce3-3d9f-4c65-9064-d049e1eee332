@@ -179,8 +179,3 @@ export default function LandingPage() {
     </ThemeProvider>
   );
 }
-"
-    }
-  ],
-  "rawPlan": "I have increased the size of the navigation logo by updating the height property for a larger visual presence on the top page."
-}
