@@ -38,7 +38,6 @@ export default function LandingPage() {
       logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CJIeKqO7zvo0s4wbiXzT3hoGtU/uploaded-1779127012413-b6g19ocl.png"
       logoAlt="MCG Merchant Services Logo"
       brandName="MCG Merchant Services"
-      button={{ text: "Login", href: "/login" }}
       className="bg-[#020617] px-4 md:px-8 justify-start"
       logoClassName="h-24 w-auto scale-150 origin-left mr-auto"
     />
