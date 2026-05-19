@@ -42,8 +42,8 @@ export default function LandingPage() {
       logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CJIeKqO7zvo0s4wbiXzT3hoGtU/uploaded-1779127012413-b6g19ocl.png"
       logoAlt="MCG Merchant Services Logo"
       brandName="MCG Merchant Services"
-      className="bg-[#020617]"
-      logoClassName="h-12 w-auto scale-125"
+      className="bg-[#020617] px-4 md:px-8"
+      logoClassName="h-14 w-auto scale-150 origin-left"
     />
   </div>
 
