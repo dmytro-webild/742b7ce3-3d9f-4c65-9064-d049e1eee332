@@ -43,6 +43,7 @@ export default function LandingPage() {
       logoAlt="MCG Merchant Services Logo"
       brandName="MCG Merchant Services"
       className="bg-[#020617]"
+      logoClassName="h-12 w-auto scale-125"
     />
   </div>
 
