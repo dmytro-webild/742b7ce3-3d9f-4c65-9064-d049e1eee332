@@ -40,6 +40,7 @@ export default function LandingPage() {
       brandName="MCG Merchant Services"
       className="bg-[#020617] px-4 md:px-8 justify-start"
       logoClassName="h-14 w-auto scale-150 origin-left mr-auto"
+      button={{ text: "Get Started", href: "#contact" }}
     />
   </div>
 
@@ -121,8 +122,6 @@ export default function LandingPage() {
       ]}
       title="Industries We Power"
       description="Trusted by businesses across various sectors."
-      metricTitleClassName="text-sm md:text-base"
-      valueClassName="text-base md:text-lg"
     />
   </div>
 
